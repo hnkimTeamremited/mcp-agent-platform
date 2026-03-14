@@ -1,0 +1,113 @@
+{
+  "Common": {
+    "appName": "MCP 에이전트 플랫폼",
+    "loading": "로딩 중...",
+    "error": "오류가 발생했습니다",
+    "save": "저장",
+    "cancel": "취소",
+    "delete": "삭제",
+    "edit": "수정",
+    "back": "뒤로",
+    "submit": "제출",
+    "confirm": "확인",
+    "close": "닫기"
+  },
+  "Nav": {
+    "dashboard": "대시보드",
+    "connections": "연결 관리",
+    "agent": "에이전트",
+    "history": "실행 기록",
+    "settings": "설정",
+    "signOut": "로그아웃"
+  },
+  "Auth": {
+    "login": "로그인",
+    "signup": "회원가입",
+    "email": "이메일",
+    "password": "비밀번호",
+    "confirmPassword": "비밀번호 확인",
+    "forgotPassword": "비밀번호를 잊으셨나요?",
+    "noAccount": "계정이 없으신가요?",
+    "hasAccount": "이미 계정이 있으신가요?",
+    "loginWithGoogle": "Google로 계속하기",
+    "loginWithGitHub": "GitHub로 계속하기",
+    "passwordMismatch": "비밀번호가 일치하지 않습니다",
+    "passwordTooShort": "비밀번호는 8자 이상이어야 합니다",
+    "signupSuccess": "계정이 생성되었습니다! 이메일을 확인하여 인증해 주세요.",
+    "authError": "인증에 실패했습니다. 다시 시도해 주세요."
+  },
+  "Dashboard": {
+    "title": "대시보드",
+    "welcome": "다시 오신 것을 환영합니다",
+    "connectedServices": "연결된 서비스",
+    "recentActions": "최근 실행",
+    "noConnections": "아직 연결된 서비스가 없습니다.",
+    "addConnection": "연결 추가"
+  },
+  "Connections": {
+    "title": "MCP 연결 관리",
+    "addNew": "연결 추가",
+    "serviceName": "서비스",
+    "status": "상태",
+    "active": "활성",
+    "inactive": "비활성",
+    "testConnection": "연결 테스트",
+    "testSuccess": "연결 성공",
+    "testFailed": "연결 실패",
+    "disconnect": "연결 해제",
+    "selectService": "서비스를 선택하세요",
+    "apiToken": "API 토큰",
+    "domain": "도메인 URL",
+    "services": {
+      "github": "GitHub",
+      "jira": "Jira",
+      "figma": "Figma",
+      "googlecalendar": "Google 캘린더"
+    }
+  },
+  "Agent": {
+    "title": "에이전트",
+    "queryPlaceholder": "쿼리를 입력하세요... (예: 'GitHub 이슈 생성')",
+    "submit": "제출",
+    "processing": "처리 중...",
+    "resultSuccess": "성공",
+    "resultPartial": "부분 성공",
+    "resultFailed": "실패",
+    "timeout": "요청 시간이 초과되었습니다",
+    "rateLimited": "요청 한도를 초과했습니다. 잠시 후 다시 시도해 주세요.",
+    "noServices": "먼저 하나 이상의 서비스를 연결해 주세요."
+  },
+  "History": {
+    "title": "실행 기록",
+    "query": "쿼리",
+    "status": "상태",
+    "date": "날짜",
+    "duration": "소요 시간",
+    "noHistory": "아직 실행 기록이 없습니다."
+  },
+  "LocaleSwitcher": {
+    "label": "언어",
+    "en": "English",
+    "ko": "한국어"
+  },
+  "Admin": {
+    "usageTitle": "무료 티어 사용량 대시보드",
+    "usageDescription": "Vercel 및 Supabase 무료 티어의 리소스 사용량을 모니터링합니다.",
+    "loading": "사용량 데이터 로딩 중...",
+    "fetchError": "사용량 데이터를 불러오지 못했습니다.",
+    "totalUsers": "전체 사용자",
+    "activeConnections": "활성 연결",
+    "actionsLast30d": "실행 (30일)",
+    "requestsLast24h": "요청 (24시간)",
+    "successRate": "성공률",
+    "freeTierUsage": "무료 티어 한도",
+    "supabaseMAU": "Supabase 월간 활성 사용자",
+    "databaseSize": "데이터베이스 크기",
+    "users": "명",
+    "actionBreakdown": "실행 상태 (30일)",
+    "success": "성공",
+    "partial": "부분 성공",
+    "failed": "실패",
+    "lastUpdated": "마지막 업데이트"
+  }
+}

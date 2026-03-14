@@ -1,0 +1,113 @@
+{
+  "Common": {
+    "appName": "MCP Agent Platform",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "close": "Close"
+  },
+  "Nav": {
+    "dashboard": "Dashboard",
+    "connections": "Connections",
+    "agent": "Agent",
+    "history": "History",
+    "settings": "Settings",
+    "signOut": "Sign Out"
+  },
+  "Auth": {
+    "login": "Log In",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginWithGoogle": "Continue with Google",
+    "loginWithGitHub": "Continue with GitHub",
+    "passwordMismatch": "Passwords do not match",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "signupSuccess": "Account created! Please check your email to verify.",
+    "authError": "Authentication failed. Please try again."
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "connectedServices": "Connected Services",
+    "recentActions": "Recent Actions",
+    "noConnections": "No services connected yet.",
+    "addConnection": "Add Connection"
+  },
+  "Connections": {
+    "title": "MCP Connections",
+    "addNew": "Add Connection",
+    "serviceName": "Service",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "testConnection": "Test Connection",
+    "testSuccess": "Connection successful",
+    "testFailed": "Connection failed",
+    "disconnect": "Disconnect",
+    "selectService": "Select a service",
+    "apiToken": "API Token",
+    "domain": "Domain URL",
+    "services": {
+      "github": "GitHub",
+      "jira": "Jira",
+      "figma": "Figma",
+      "googlecalendar": "Google Calendar"
+    }
+  },
+  "Agent": {
+    "title": "Agent",
+    "queryPlaceholder": "Type your query... (e.g., 'Create a GitHub issue')",
+    "submit": "Submit",
+    "processing": "Processing...",
+    "resultSuccess": "Success",
+    "resultPartial": "Partial Success",
+    "resultFailed": "Failed",
+    "timeout": "Request timed out",
+    "rateLimited": "Rate limit exceeded. Please try again later.",
+    "noServices": "Please connect at least one service first."
+  },
+  "History": {
+    "title": "Action History",
+    "query": "Query",
+    "status": "Status",
+    "date": "Date",
+    "duration": "Duration",
+    "noHistory": "No actions yet."
+  },
+  "LocaleSwitcher": {
+    "label": "Language",
+    "en": "English",
+    "ko": "Korean"
+  },
+  "Admin": {
+    "usageTitle": "Free Tier Usage Dashboard",
+    "usageDescription": "Monitor resource usage across Vercel and Supabase free tiers.",
+    "loading": "Loading usage data...",
+    "fetchError": "Failed to load usage data.",
+    "totalUsers": "Total Users",
+    "activeConnections": "Active Connections",
+    "actionsLast30d": "Actions (30 days)",
+    "requestsLast24h": "Requests (24h)",
+    "successRate": "success rate",
+    "freeTierUsage": "Free Tier Limits",
+    "supabaseMAU": "Supabase Monthly Active Users",
+    "databaseSize": "Database Size",
+    "users": "users",
+    "actionBreakdown": "Action Status (30 days)",
+    "success": "Success",
+    "partial": "Partial",
+    "failed": "Failed",
+    "lastUpdated": "Last updated"
+  }
+}
